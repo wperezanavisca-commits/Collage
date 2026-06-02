@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: linear-gradient( to left, rgb(194, 157, 157), rgb(148, 180, 148), rgb(230, 198, 141));
+}
+
+h1{
+    font-size: 40px;
+    font-family:Tahoma, sans-serif;
+    text-align: center;
+    color: white;
+    background-color: rgb(101, 185, 129);
+}
+
+.contenedor{
+    width: 95%;
+    height: 95%;
+    margin: 0 auto;
+}
+
+.contenedor-tarjetas{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    padding: 20px;
+}
+
+.fotos{
+    width: 210px;
+    height: 300px;
+    overflow: hidden;
+    transform: rotate(5deg);
+    transition: transform 1s ease;
+}
+
+.fotos-derecha{
+    width: 210px;
+    height: 300px;
+    overflow: hidden;
+    transform: rotate(-5deg);
+    transition: transform 1s ease;
+}
+
+.fotos-derecha:hover{
+    transform: rotate(0deg);
+}
+.fotos:hover{
+    transform: rotate(0deg);
+}
+    
+img{
+    width: 180px;
+    height:270px;
+    border: 15px solid rgb(138, 128, 128);
+}
+
+
+/* Para computadora */
+@media(max-width: 900px){
+    .contenedor-tarjetas{
+    grid-template-columns: repeat(5, 1fr);
+}
+}
+
+/* Para tablet*/
+@media(max-width: 768px){
+    .contenedor-tarjetas{
+    grid-template-columns: repeat(3, 1fr);
+}
+}
+
+/* Para celular */
+@media(max-width: 480px){
+    .contenedor-tarjetas{
+    grid-template-columns: 1fr;
+}
+}
+
